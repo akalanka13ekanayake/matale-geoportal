@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery | Matale</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500&family=Work+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-matale fixed-top">
+  <div class="container">
+    <a class="navbar-brand navbar-brand-matale" href="index.html">
+      <svg class="leaf-mark" viewBox="0 0 40 40" fill="none"><path d="M20 4C10 10 6 20 12 32C14 24 20 18 30 14C24 10 22 6 20 4Z" fill="#B5651D"/><path d="M12 32C10 24 12 16 20 10" stroke="#4F6F52" stroke-width="1.6" stroke-linecap="round"/></svg>
+      Matale
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMain">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">History &amp; Culture</a></li>
+        <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="geoportal.html">Geo-Portal</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <div class="container">
+    <span class="eyebrow">In Pictures</span>
+    <h1 class="mt-3" style="font-size:clamp(2.2rem,5vw,3.4rem);">The village, up close.</h1>
+    <p class="mt-3" style="max-width:600px; color:var(--palmleaf-2);">Temples, gardens, and everyday craft — filter by theme or tap any photo to view it larger.</p>
+  </div>
+</header>
+
+<section class="section bg-paper">
+  <div class="container">
+    <div class="text-center mb-5" data-reveal>
+      <button class="filter-pill active" data-filter="all">All</button>
+      <button class="filter-pill" data-filter="heritage">Heritage</button>
+      <button class="filter-pill" data-filter="spice">Spice Gardens</button>
+      <button class="filter-pill" data-filter="nature">Nature</button>
+    </div>
+
+    <div class="row g-4" id="galleryGrid">
+
+      <div class="col-md-4 col-6" data-reveal>
+        <div class="gallery-item" data-cat="heritage">
+          <img src="images/image_6.png" alt="Aluvihare Rock Temple entrance">
+          <div class="gallery-caption">Aluvihara Rock Temple — 3rd century BC</div>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-6" data-reveal data-reveal-delay="60">
+        <div class="gallery-item" data-cat="heritage">
+          <img src="images/image_7.png" alt="Cave shrine interior at Aluvihara">
+          <div class="gallery-caption">Cave shrine interior, Aluvihara</div>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-6" data-reveal data-reveal-delay="120">
+        <div class="gallery-item" data-cat="heritage">
+          <img src="images/image_8.png" alt="Nalanda Gedige stone temple">
+          <div class="gallery-caption">Nalanda Gedige — 8th–11th century</div>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-6" data-reveal>
+        <div class="gallery-item" data-cat="heritage">
+          <img src="images/image_9.png" alt="Nalanda Gedige stupa detail">
+          <div class="gallery-caption">Stupa detail, Nalanda Gedige</div>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-6" data-reveal data-reveal-delay="60">
+        <div class="gallery-item" data-cat="heritage">
+          <img src="images/image_10.png" alt="Sri Muthumariamman Kovil gopuram">
+          <div class="gallery-caption">Sri Muthumariamman Kovil gopuram</div>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-6" data-reveal data-reveal-delay="120">
+        <div class="gallery-item" data-cat="spice">
+          <img src="images/image_12.png" alt="Harvested Sri Lankan spices">
+          <div class="gallery-caption">Cinnamon, pepper &amp; cardamom</div>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-6" data-reveal>
+        <div class="gallery-item" data-cat="spice">
+          <img src="images/image_11.png" alt="Cinnamon plant growing in a garden">
+          <div class="gallery-caption">Cinnamon under cultivation</div>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-6" data-reveal data-reveal-delay="60">
+        <div class="gallery-item" data-cat="spice">
+          <img src="images/image_13.png" alt="Hand-peeling cinnamon bark">
+          <div class="gallery-caption">Hand-peeling cinnamon bark</div>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-6" data-reveal data-reveal-delay="120">
+        <div class="gallery-item" data-cat="spice">
+          <img src="images/image_16.png" alt="Black pepper fruit clusters">
+          <div class="gallery-caption">Black pepper, ripening on the vine</div>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-6" data-reveal>
+        <div class="gallery-item" data-cat="nature">
+          <img src="images/image_14.png" alt="Misty viewpoint at Riverston, Matale">
+          <div class="gallery-caption">Riverston — misty highlands above the village</div>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-6" data-reveal data-reveal-delay="60">
+        <div class="gallery-item" data-cat="nature">
+          <img src="images/image_15.png" alt="Grassland at Pitawala Pathana, Knuckles range">
+          <div class="gallery-caption">Pitawala Pathana grasslands, Knuckles range</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox-overlay" id="lightboxOverlay">
+  <button class="lightbox-close" id="lightboxClose">&times;</button>
+  <div>
+    <img id="lightboxImg" src="" alt="">
+    <p class="lightbox-caption" id="lightboxCaption"></p>
+  </div>
+</div>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer-matale">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <h5>Matale</h5>
+        <p class="small" style="color:rgba(243,236,221,0.75);">An independent village identity &amp; Geo-Portal project documenting the people, places, and spatial data of Matale, Central Province, Sri Lanka.</p>
+      </div>
+      <div class="col-lg-2 col-6">
+        <h5 class="h6">Explore</h5>
+        <ul class="list-unstyled small">
+          <li class="mb-2"><a href="about.html">History &amp; Culture</a></li>
+          <li class="mb-2"><a href="gallery.html">Gallery</a></li>
+          <li class="mb-2"><a href="geoportal.html">Geo-Portal</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-2 col-6">
+        <h5 class="h6">Connect</h5>
+        <ul class="list-unstyled small">
+          <li class="mb-2"><a href="contact.html">Contact</a></li>
+          <li class="mb-2"><a href="contact.html#comments">Comments</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <h5 class="h6">Village newsletter</h5>
+        <form id="newsletterForm" class="d-flex gap-2 flex-wrap">
+          <input type="email" required placeholder="you@example.com" class="form-control form-control-spice" style="max-width:220px;">
+          <button class="btn-spice" type="submit">Subscribe</button>
+        </form>
+        <p id="newsletterStatus" class="small mt-2 d-none" style="color:var(--turmeric);"></p>
+      </div>
+    </div>
+    <div class="footer-bottom d-flex justify-content-between flex-wrap gap-2">
+      <span>© 2026 Matale Village Portal.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

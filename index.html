@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Matale | The Village of Spice &amp; Stone</title>
+<meta name="description" content="An interactive village identity platform and Geo-Portal for Matale, Sri Lanka — spice country, ancient temples, and open spatial data.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500&family=Work+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ NAVBAR ============ -->
+<nav class="navbar navbar-expand-lg navbar-matale fixed-top">
+  <div class="container">
+    <a class="navbar-brand navbar-brand-matale" href="index.html">
+      <svg class="leaf-mark" viewBox="0 0 40 40" fill="none"><path d="M20 4C10 10 6 20 12 32C14 24 20 18 30 14C24 10 22 6 20 4Z" fill="#B5651D"/><path d="M12 32C10 24 12 16 20 10" stroke="#4F6F52" stroke-width="1.6" stroke-linecap="round"/></svg>
+      Matale
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMain">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">History &amp; Culture</a></li>
+        <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="geoportal.html">Geo-Portal</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero">
+  <svg class="spice-trail" viewBox="0 0 1200 800" preserveAspectRatio="none">
+    <path d="M -50 600 C 200 500, 300 700, 550 550 S 900 350, 1250 420" />
+    <circle class="node n1" cx="550" cy="550" r="4" fill="#D9A404"/>
+    <circle class="node n2" cx="780" cy="430" r="3.5" fill="#4F6F52"/>
+    <circle class="node n3" cx="300" cy="600" r="3" fill="#D9A404"/>
+  </svg>
+
+  <div class="hero-bg-carousel" id="heroBgCarousel">
+    <div class="hero-bg-slide is-active">
+      <img src="images/hero_1.png"
+           data-fallback="https://commons.wikimedia.org/wiki/Special:FilePath/Aluvihare%20Cave%20Temple-Sri%20Lanka%20(1).jpg"
+           alt="Aluvihare Rock Temple, Matale" loading="eager" decoding="async">
+    </div>
+    <div class="hero-bg-slide">
+      <img src="images/hero_2.png"
+           alt="Cinnamon cultivation in Matale" loading="lazy" decoding="async">
+    </div>
+    <div class="hero-bg-slide">
+      <img src="images/hero_3.png"
+           alt="Sri Muthumariamman Kovil, Matale" loading="lazy" decoding="async">
+    </div>
+  </div>
+  <div class="hero-bg-overlay"></div>
+
+  <div class="container hero-visual">
+    <div class="row align-items-center">
+      <div class="col-lg-8">
+        <span class="hero-eyebrow">07°28′N 80°37′E · Central Province, Sri Lanka</span>
+        <h1>Matale — where <em>spice</em><br>meets <em>stone</em>.</h1>
+        <p class="lead">A village identity platform for Matale: home to Sri Lanka's finest cinnamon and cardamom gardens, the rock temple where the Buddhist scriptures were first written down, and a community that has traded in fragrance for two thousand years.</p>
+        <div class="d-flex gap-3 flex-wrap mt-4">
+          <a href="geoportal.html" class="btn-spice">Open the Geo-Portal &nearr;</a>
+          <a href="about.html" class="btn-outline-spice">Our story</a>
+        </div>
+        <div class="hero-stats">
+          <div><span class="stat-num" data-count="2300" data-suffix="+">0</span><span class="stat-label">Years of Spice Trade</span></div>
+          <div><span class="stat-num" data-count="13">0</span><span class="stat-label">Rock Caves at Aluvihara</span></div>
+          <div><span class="stat-num" data-count="20" data-suffix=" ha">0</span><span class="stat-label">Spice Garden Land</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-bg-dots">
+    <button class="hero-bg-dot is-active" aria-label="Slide 1"></button>
+    <button class="hero-bg-dot" aria-label="Slide 2"></button>
+    <button class="hero-bg-dot" aria-label="Slide 3"></button>
+  </div>
+</header>
+
+<!-- ============ INTRO ============ -->
+<section class="section bg-paper">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-5" data-reveal>
+        <span class="eyebrow">Welcome</span>
+        <h2 class="mt-3 mb-3" style="font-size:2.3rem;">A living village, not a postcard.</h2>
+        <p class="text-secondary">Matale District sits in a green fold of Sri Lanka's Central Province, 25&nbsp;km north of Kandy on the road to Dambulla. Long before it appeared on any trade map, its hillsides were already thick with cinnamon, pepper, and cardamom — the same crops that drew merchants across oceans and still shape daily life here.</p>
+        <p class="text-secondary">This platform was built by a resident to bring that everyday village — its temples, its gardens, its people — online, alongside a Geo-Portal for anyone who needs real spatial data on the area.</p>
+      </div>
+      <div class="col-lg-7">
+        <div class="row g-4">
+          <div class="col-sm-6" data-reveal>
+            <div class="card-matale">
+              <div class="card-img-wrap"><img src="images/image_1.png" alt="Cinnamon cultivation in Matale"></div>
+              <div class="card-body">
+                <span class="tag">Agriculture</span>
+                <h3 class="h5">True Ceylon Cinnamon</h3>
+                <p class="small text-secondary mb-0">Cinnamomum verum still grows and is hand-peeled here exactly as it was centuries ago.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6" data-reveal data-reveal-delay="120">
+            <div class="card-matale">
+              <div class="card-img-wrap"><img src="images/image_2.png" alt="Sri Muthumariamman Kovil, Matale"></div>
+              <div class="card-body">
+                <span class="tag">Heritage</span>
+                <h3 class="h5">Muthumariamman Kovil</h3>
+                <p class="small text-secondary mb-0">A 150-year-old Hindu temple with one of the tallest gopuram towers on the island.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ATTRACTIONS ============ -->
+<section class="section bg-leaf">
+  <div class="container">
+    <div class="text-center mb-5" data-reveal>
+      <span class="eyebrow justify-content-center">Explore</span>
+      <h2 class="mt-3" style="font-size:2.3rem;">Landmarks worth the walk</h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4" data-reveal>
+        <div class="card-matale">
+          <div class="card-img-wrap"><img src="images/image_3.png" alt="Aluvihare Rock Temple cave shrine"></div>
+          <div class="card-body">
+            <span class="tag">3rd Century BC</span>
+            <h3 class="h5">Aluvihara Rock Temple</h3>
+            <p class="small text-secondary">Thirteen rock caves where the Pāli Canon was first set down in writing on ola leaves during King Vaḷagamba's reign.</p>
+            <a href="geoportal.html" class="small fw-semibold">Locate on map &rarr;</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4" data-reveal data-reveal-delay="100">
+        <div class="card-matale">
+          <div class="card-img-wrap"><img src="images/image_4.png" alt="Nalanda Gedige stone temple"></div>
+          <div class="card-body">
+            <span class="tag">8th – 11th Century</span>
+            <h3 class="h5">Nalanda Gedige</h3>
+            <p class="small text-secondary">A single stone temple fusing Hindu and Buddhist design, standing near the geographical centre of Sri Lanka.</p>
+            <a href="geoportal.html" class="small fw-semibold">Locate on map &rarr;</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4" data-reveal data-reveal-delay="200">
+        <div class="card-matale">
+          <div class="card-img-wrap"><img src="images/image_5.png" alt="Sri Lankan spices from Matale"></div>
+          <div class="card-body">
+            <span class="tag">Working Farm</span>
+            <h3 class="h5">National Spice Garden</h3>
+            <p class="small text-secondary">Over 20 hectares of cinnamon, pepper, cardamom, and nutmeg, with guided walks run by the local farming cooperative.</p>
+            <a href="geoportal.html" class="small fw-semibold">Locate on map &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GEOPORTAL CTA ============ -->
+<section class="section bg-bark">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6" data-reveal>
+        <span class="eyebrow">For Residents, Planners &amp; Visitors</span>
+        <h2 class="mt-3 mb-3" style="font-size:2.2rem;">One map. Every layer of the village.</h2>
+        <p style="color:var(--palmleaf-2);">Our Geo-Portal lets you switch between landmarks, land use, roads, and administrative boundaries — and pull the underlying spatial data whenever you need it for planning, research, or a school project.</p>
+        <a href="geoportal.html" class="btn-spice mt-2">Open the Geo-Portal &nearr;</a>
+      </div>
+      <div class="col-lg-6" data-reveal data-reveal-delay="150">
+        <div class="row g-3">
+          <div class="col-6">
+            <div class="geo-panel" style="background:rgba(243,236,221,0.06); border-color:rgba(243,236,221,0.18);">
+              <span class="data-chip"><span class="geo-legend-dot" style="background:var(--cinnamon)"></span>Landmarks</span>
+              <p class="mt-2 small mb-0" style="color:var(--palmleaf-2);">Temples, gardens &amp; civic sites, geo-tagged</p>
+            </div>
+          </div>
+          <div class="col-6">
+            <div class="geo-panel" style="background:rgba(243,236,221,0.06); border-color:rgba(243,236,221,0.18);">
+              <span class="data-chip"><span class="geo-legend-dot" style="background:var(--cardamom)"></span>Land Use</span>
+              <p class="mt-2 small mb-0" style="color:var(--palmleaf-2);">Agriculture, forest &amp; settlement zones</p>
+            </div>
+          </div>
+          <div class="col-6">
+            <div class="geo-panel" style="background:rgba(243,236,221,0.06); border-color:rgba(243,236,221,0.18);">
+              <span class="data-chip"><span class="geo-legend-dot" style="background:var(--turmeric)"></span>Roads</span>
+              <p class="mt-2 small mb-0" style="color:var(--palmleaf-2);">Main routes to Kandy &amp; Dambulla</p>
+            </div>
+          </div>
+          <div class="col-6">
+            <div class="geo-panel" style="background:rgba(243,236,221,0.06); border-color:rgba(243,236,221,0.18);">
+              <span class="data-chip"><span class="geo-legend-dot" style="background:var(--clove)"></span>Boundary</span>
+              <p class="mt-2 small mb-0" style="color:var(--palmleaf-2);">Village administrative extent</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ COMMUNITY VOICES ============ -->
+<section class="section bg-paper">
+  <div class="container">
+    <div class="text-center mb-5" data-reveal>
+      <span class="eyebrow justify-content-center">Community</span>
+      <h2 class="mt-3" style="font-size:2.3rem;">What neighbours are saying</h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4" data-reveal>
+        <div class="p-4 h-100" style="background:var(--palmleaf); border-radius:6px;">
+          <p class="fst-italic">"Finally a place to send visitors before they arrive — the spice garden hours alone save me a dozen phone calls a week."</p>
+          <p class="fw-semibold mb-0 mt-3">— Kasun Perera, Spice Garden Guide</p>
+        </div>
+      </div>
+      <div class="col-md-4" data-reveal data-reveal-delay="100">
+        <div class="p-4 h-100" style="background:var(--palmleaf); border-radius:6px;">
+          <p class="fst-italic">"The Geo-Portal helped our temple committee measure the exact boundary for the new pilgrim car park."</p>
+          <p class="fw-semibold mb-0 mt-3">— Ven. Sumana Thera, Aluvihara</p>
+        </div>
+      </div>
+      <div class="col-md-4" data-reveal data-reveal-delay="200">
+        <div class="p-4 h-100" style="background:var(--palmleaf); border-radius:6px;">
+          <p class="fst-italic">"As a planning student, this is exactly the kind of open local data I wish every village published."</p>
+          <p class="fw-semibold mb-0 mt-3">— Dilini Wickramasinghe, Researcher</p>
+        </div>
+      </div>
+    </div>
+    <div class="text-center mt-5" data-reveal>
+      <a href="contact.html#comments" class="btn-outline-spice" style="border-color:var(--cinnamon); color:var(--bark);">Leave your own note &darr;</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer-matale">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <h5>Matale</h5>
+        <p class="small" style="color:rgba(243,236,221,0.75);">An independent village identity &amp; Geo-Portal project documenting the people, places, and spatial data of Matale, Central Province, Sri Lanka.</p>
+      </div>
+      <div class="col-lg-2 col-6">
+        <h5 class="h6">Explore</h5>
+        <ul class="list-unstyled small">
+          <li class="mb-2"><a href="about.html">History &amp; Culture</a></li>
+          <li class="mb-2"><a href="gallery.html">Gallery</a></li>
+          <li class="mb-2"><a href="geoportal.html">Geo-Portal</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-2 col-6">
+        <h5 class="h6">Connect</h5>
+        <ul class="list-unstyled small">
+          <li class="mb-2"><a href="contact.html">Contact</a></li>
+          <li class="mb-2"><a href="contact.html#comments">Comments</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <h5 class="h6">Village newsletter</h5>
+        <form id="newsletterForm" class="d-flex gap-2 flex-wrap">
+          <input type="email" required placeholder="you@example.com" class="form-control form-control-spice" style="max-width:220px;">
+          <button class="btn-spice" type="submit">Subscribe</button>
+        </form>
+        <p id="newsletterStatus" class="small mt-2 d-none" style="color:var(--turmeric);"></p>
+      </div>
+    </div>
+    <div class="footer-bottom d-flex justify-content-between flex-wrap gap-2">
+      <span>© 2026 Matale Village Portal.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
